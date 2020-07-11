@@ -1,0 +1,2 @@
+# Predictions
+This project predicts the future ISS' passes over your head. To achieve that we use your location, **but we can ensure you that we will respect your privacy and do not use that information for anything else than the predictions. **
