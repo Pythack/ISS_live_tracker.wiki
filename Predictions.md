@@ -1,2 +1,2 @@
 # Predictions
-This project predicts the future ISS' passes over your head. To achieve that we use your location, <b>but we can ensure you that we will respect your privacy and do not use that information for anything else than the predictions. </b>To find the future passes, we use an API which homepage can be accessed by clicking <a href="">here</a>. 
+This project predicts the future ISS' passes over your head. To achieve that we use your location, <b>but we can ensure you that we will respect your privacy and do not use that information for anything else than the predictions. </b>To find the future passes, we use an API which homepage can be accessed by clicking <a href="https://www.n2yo.com/api/">here</a>. 
